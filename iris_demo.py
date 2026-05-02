@@ -3,6 +3,7 @@ import pandas as pd
 import numpy as np
 from fontTools.diff import color
 # "更新：增加图片高清设置"
+#分支修改标题
 
 # 解决中文显示
 plt.rcParams["font.sans-serif"] = ["SimHei"]  # 用黑体显示中文
@@ -13,6 +14,7 @@ df = pd.DataFrame({
     "语文":[85,92,78,88],
     "数学":[90,86,79,80]
 })
+plt.title("iris_demo")
 
 # 折线图
 # plt.plot(df["姓名"], df["语文"], label="语文", color="red", marker="o")
