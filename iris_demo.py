@@ -2,6 +2,7 @@ import matplotlib.pyplot as plt  # 必备
 import pandas as pd
 import numpy as np
 from fontTools.diff import color
+# "更新：增加图片高清设置"
 
 # 解决中文显示
 plt.rcParams["font.sans-serif"] = ["SimHei"]  # 用黑体显示中文
